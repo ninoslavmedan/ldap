@@ -13,6 +13,8 @@ spec:
       labels:
         app: openldap
     spec:
+      nodeSelector:
+        kubernetes.io/hostname: minikube
       containers:
       - name: openldap
         image: osixia/openldap:1.5.0
